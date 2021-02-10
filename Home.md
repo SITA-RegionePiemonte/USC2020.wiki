@@ -18,6 +18,8 @@ Maggiori informazioni sul progetto USC: https://www.regione.piemonte.it/web/temi
 <p align="center"> 
 <img src="/immagini/USC.png" alt="drawing" width="400">
 </p>
+[[https://github.com/SITA-RegionePiemonte/USC2020/blob/main/immagini/USC.png|alt=octocat]]
+
 
 ## Licenza
 
