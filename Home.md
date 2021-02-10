@@ -14,13 +14,4 @@ La documentazione ufficiale, allegata alla [Deliberazione della Giunta Regionale
 Maggiori informazioni sul progetto USC: https://www.regione.piemonte.it/web/temi/ambiente-territorio/territorio/urbanistica/urbanistica-senza-carta.
 
 
-
-<p align="center"> 
-<img src="/immagini/USC.png" alt="drawing" width="400">
-</p>
 [[https://github.com/SITA-RegionePiemonte/USC2020/blob/main/immagini/USC.png|alt=octocat]]
-
-
-## Licenza
-
-[CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it)
