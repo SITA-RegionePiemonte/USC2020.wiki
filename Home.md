@@ -7,9 +7,10 @@ La documentazione ufficiale, allegata alla [Deliberazione della Giunta Regionale
 
  - [Fascicolo 1 - Le componenti normalizzate](https://github.com/SITA-RegionePiemonte/USC2020/tree/main/docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf)
 
-https://docs.google.com/viewer?url=${https://github.com/SITA-RegionePiemonte/USC2020/blob/main/docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf}
+https://docs.google.com/viewer?url=${https://github.com/SITA-RegionePiemonte/USC2020/raw/main/docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf}
 
 https://github.com/SITA-RegionePiemonte/USC2020/blob/main/docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf
+https://github.com/SITA-RegionePiemonte/USC2020/raw/main/docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf
 
 https://docs.google.com/viewer?url=https://raw.githubusercontent.com/degoes-consulting/lambdaconf-2015/master/speakers/jdegoes/intro-purescript/presentation.pdf
 
