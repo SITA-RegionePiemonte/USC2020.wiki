@@ -5,8 +5,9 @@ In queste pagine è raccolta la documentazione relativa all'applicazione pratica
 
 La documentazione ufficiale, allegata alla [Deliberazione della Giunta Regionale della Regione Piemonte n. 1-2681 del 28 dicembre 2020](http://www.regione.piemonte.it/governo/bollettino/abbonati/2021/03/attach/dgr_02681_1050_29122020.pdf), è disponibile nella cartella Docs:
 
- - [Fascicolo 1 - Le componenti normalizzate](docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf)
-https://docs.google.com/viewer?url=${docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf}
+ - [Fascicolo 1 - Le componenti normalizzate](https://github.com/SITA-RegionePiemonte/USC2020/docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf)
+
+https://docs.google.com/viewer?url=${https://github.com/SITA-RegionePiemonte/USC2020/docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf}
 
  - [Fascicolo 2 - Gli elaborati di consegna](docs/USC_fascicolo2_ElaboratiConsegna_v02_dicembre2020-compresso.pdf)
 
