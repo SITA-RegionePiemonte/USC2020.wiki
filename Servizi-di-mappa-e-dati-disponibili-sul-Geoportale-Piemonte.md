@@ -42,7 +42,8 @@ Si prega di evitare di utilizzare i servizi WFS per visualizzare i dati su esten
    </td>
   </tr>
   <tr>
-   <td colspan="3" ><em>La cartografia catastale può anche essere scaricata su taglio comunale accedendo a </em><a href="http://visregpga.territorio.csi.it/visregpga/?printEnabled=true&ricercaTopoEnabled=true&lang=it&topic=BDTRE&bgLayer=0&layers=Download_per_comune20180319132344034&X=5013275.00&Y=413698.50&zoom=7">http://visregpga.territorio.csi.it/visregpga/?printEnabled=true&ricercaTopoEnabled=true&lang=it&topic=BDTRE&bgLayer=0&layers=Download_per_comune20180319132344034&X=5013275.00&Y=413698.50&zoom=7</a>   \
+   <td colspan="3" ><em>La cartografia catastale può anche essere scaricata su taglio comunale accedendo a </em>
+[qui](http://visregpga.territorio.csi.it/visregpga/?printEnabled=true&ricercaTopoEnabled=true&lang=it&topic=BDTRE&bgLayer=0&layers=Download_per_comune20180319132344034&X=5013275.00&Y=413698.50&zoom=7)
 <em>Occorre, sulla mappa che appare, cliccare sul comune di interesse e quindi, sul popup che si apre, selezionare l’url “mosaica</em>ti”.
    </td>
   </tr>
