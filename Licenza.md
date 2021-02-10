@@ -1,0 +1,1 @@
+Tutto il materiale relativo al progetto USC è soggetto alla licenza [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it).
