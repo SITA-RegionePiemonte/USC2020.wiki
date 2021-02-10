@@ -9,6 +9,9 @@ La documentazione ufficiale, allegata alla [Deliberazione della Giunta Regionale
 
 https://docs.google.com/viewer?url=${https://github.com/SITA-RegionePiemonte/USC2020/docs/USC_fascicolo1_ComponentiNormalizzate_v2_dicembre2020-compresso.pdf}
 
+https://docs.google.com/viewer?url=https://raw.githubusercontent.com/degoes-consulting/lambdaconf-2015/master/speakers/jdegoes/intro-purescript/presentation.pdf
+
+
  - [Fascicolo 2 - Gli elaborati di consegna](docs/USC_fascicolo2_ElaboratiConsegna_v02_dicembre2020-compresso.pdf)
 
  - [Fascicolo 3 - Catalogo della banca dati urbanistica - Specifica informatica](docs/USC_fascicolo3_specificaInformatica_v02_dicembre2020-compresso.pdf)
