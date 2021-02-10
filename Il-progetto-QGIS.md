@@ -1,6 +1,6 @@
 Il progetto QGIS, realizzato su Qgis 3.10, comprende tutti gli Strati, Temi e Classi previsti dalla Specifica (fascicolo 3), ordinati nella Table of Content (TOC) nello stesso modo (Fig.1).
 
-[[https://github.com/SITA-RegionePiemonte/USC2020/blob/main/immagini/help_TOC.gif "TOC di QGIS"|alt=octocat]]
+[[https://github.com/SITA-RegionePiemonte/USC2020/blob/main/immagini/help_TOC.gif|alt=octocat]]
 
 
 _Fig. 1 - La TOC del progetto è organizzata in Strati, Temi e Classi come la specifica (Fascicolo 3)_
